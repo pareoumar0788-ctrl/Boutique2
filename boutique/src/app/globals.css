@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #171b26;
+  --paper: #fbf7ee;
+  --paper-raised: #ffffff;
+  --amber: #f2a93b;
+  --amber-deep: #d98a1f;
+  --emerald: #0f6a4c;
+  --emerald-deep: #0b4f39;
+  --line: #e4dcc9;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-paper-raised: var(--paper-raised);
+  --color-amber: var(--amber);
+  --color-amber-deep: var(--amber-deep);
+  --color-emerald: var(--emerald);
+  --color-emerald-deep: var(--emerald-deep);
+  --color-line: var(--line);
+  --font-display: "Sora", Arial, sans-serif;
+  --font-body: "Inter", Arial, sans-serif;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+/* Motif signature : bandeau inspire des losanges de tissus wax, utilise comme separateur de section */
+.wax-strip {
+  height: 10px;
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--amber) 0px,
+    var(--amber) 10px,
+    var(--emerald) 10px,
+    var(--emerald) 20px
+  );
+}
+
+.wax-strip-thin {
+  height: 5px;
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--amber) 0px,
+    var(--amber) 6px,
+    var(--emerald) 6px,
+    var(--emerald) 12px
+  );
+}
